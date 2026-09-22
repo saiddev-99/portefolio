@@ -134,6 +134,8 @@ const EMAIL_CONFIG = {
 ## 🔧 **Dépannage**
 
 ### Console du navigateur (F12)
+
+
 - Regardez les messages d'erreur
 - Vérifiez les identifiants
 - Testez la connexion

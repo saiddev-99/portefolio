@@ -198,9 +198,9 @@ document.addEventListener('DOMContentLoaded', function() {
     
     // Configuration EmailJS - À remplacer par vos vrais IDs
     const EMAIL_CONFIG = {
-        publicKey: 'VOTRE_PUBLIC_KEY', // Remplacez par votre clé publique
-        serviceId: 'VOTRE_SERVICE_ID', // Remplacez par votre ID de service
-        templateId: 'VOTRE_TEMPLATE_ID' // Remplacez par votre ID de template
+        publicKey: 'EDn9EiRxbp2bOP8Kl', // Remplacez par votre clé publique
+        serviceId: 'service_tay6h58', // Remplacez par votre ID de service
+        templateId: 'template_cvexfo9' // Remplacez par votre ID de template
     };
     
     // Initialiser EmailJS
