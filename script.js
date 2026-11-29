@@ -85,25 +85,9 @@ document.addEventListener('DOMContentLoaded', function() {
     // =====================================
     
     window.addEventListener('scroll', function() {
-        if (window.scrollY > 50) {
-            navbar.style.background = 'rgba(255, 255, 255, 0.95)';
-            navbar.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.1)';
-        } else {
-            navbar.style.background = 'rgba(255, 255, 255, 0.9)';
-            navbar.style.boxShadow = 'none';
-        }
-        
-        // Mise à jour pour le mode sombre
-        if (document.documentElement.getAttribute('data-theme') === 'dark') {
-            if (window.scrollY > 50) {
-                navbar.style.background = 'rgba(15, 23, 42, 0.95)';
-            } else {
-                navbar.style.background = 'rgba(15, 23, 42, 0.9)';
-            }
-        }
+        navbar.classList.toggle('scrolled', window.scrollY > 50);
     });
-    
-    // =====================================
+        // =====================================
     // NAVIGATION FLUIDE
     // =====================================
     
@@ -447,4 +431,4 @@ document.addEventListener('DOMContentLoaded', function() {
     console.log('🚀 Portefeuille initialisé avec succès !');
     console.log('💡 Astuce : Essayez le code Konami pour une surprise !');
     
-}); 
+});
